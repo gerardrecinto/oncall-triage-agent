@@ -23,8 +23,3 @@ Use an arm64 Python on Apple silicon. An x86_64 Python resolves to an old torch 
 
 On the 5 error lines in the sample log, the zero-shot model labels 4 correctly. It reads the "container exceeded memory limit, exit code 137" line as an authentication failure. Plain category names scored 3 of 5; descriptive labels plus the template "This CI error means {}." scored 4 of 5. Five lines is too small to say anything about general accuracy.
 
-## Not done
-
-- No LLM API call. The orchestration is a fixed sequence of tool calls, not a model choosing tools. Swapping in Claude tool use against the same MCP server is the next step; it has not been built or run.
-- No fine-tuning. The model is used as published.
-- Classifier accuracy is only checked on the sample log.
