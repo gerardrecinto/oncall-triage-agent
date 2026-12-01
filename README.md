@@ -1,5 +1,7 @@
 # oncall-triage-agent
 
+**Live site:** [https://gerardrecinto.github.io/oncall-triage-agent/](https://gerardrecinto.github.io/oncall-triage-agent/)
+
 Small on-call triage tool for CI failures. A Hugging Face zero-shot model (PyTorch) labels error lines from a build log, and an MCP client calls tools on an MCP server to pull errors, classify them, and look up a runbook step.
 
 ## What it does
